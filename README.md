@@ -57,3 +57,4 @@ The system operates through four stages:
 
 ## Project Context
 Developed as part of the M.S. in Technology Innovation — Connected Devices track at the University of Washington, exploring how sensing technologies, embedded systems, and physical interfaces can encourage more sustainable everyday behaviors.
+Independently designed, built, and programmed the complete hardware-software system.
