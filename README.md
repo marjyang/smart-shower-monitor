@@ -2,7 +2,11 @@
 
 A connected hardware system that monitors real-time water consumption and helps users develop more sustainable shower habits through visual feedback and customizable weekly consumption goals.
 
-Developed as part of the M.S. in Technology Innovation — Connected Devices track at the University of Washington.
+![Completed Prototype](images/devices.png)
+
+*Final sensing device (left) and interactive display device (right).*
+
+Developed as part of the M.S. in Technology Innovation, Connected Devices track at the University of Washington.
 
 ## Overview
 
