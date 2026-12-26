@@ -1,4 +1,4 @@
-# Smart Shower — IoT Water Monitoring System
+# Smart Shower: IoT Water Monitoring System
 
 A connected hardware system that monitors real-time water consumption and helps users develop more sustainable shower habits through visual feedback and customizable weekly consumption goals.
 
